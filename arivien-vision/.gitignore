@@ -1,0 +1,17 @@
+.env
+config/mosquitto/passwd
+config/frigate/*.db
+config/frigate/model_cache/
+config/frigate/.local/
+config/frigate/backup.db
+__pycache__/
+*.egg-info/
+.pytest_cache/
+qa/out/
+qa/probe.py
+engine/build/
+*.egg-info/
+reports/
+
+# Rust build output
+engine/target/
